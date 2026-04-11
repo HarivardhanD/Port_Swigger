@@ -30,3 +30,20 @@
 
 
 # Parameter based access control methods
+
+- Some applications store the users credential and roles in a user-controllable location ,  such as :
+    - The hidden field
+    - A Cookie
+    - A preset query String parameter
+
+## LAB -  User role controlled by request parameter
+
+- The lab has an admin panel [ WE NEED ACCESS TO THIS ]
+- I tried ` robots.txt` --> nothing found 
+- Then viewed page source and browsed --> NOTHING FOUND
+- Then used Burp-Suite and captured the https via intercept and then sent to repeater
+- Then I logged into the account and again captured the `https` .
+- Then there i found `ADMIN=false` i changed it to `ADMIN=true` and hit send
+- I found i was able to access the admin panel 
+- Then i went to website and went to `inspect-->Storage-->Cookies` and changed the `ADMIN=true`
+- Hence got the access !
